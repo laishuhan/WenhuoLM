@@ -38,6 +38,27 @@ tokens → wte + wpe → [LN → 因果多头自注意力 → 残差 → LN → 
 `d_model=64, n_layers=4, n_heads=4, d_ff=256, block_size=128`，
 训练用 AdamW（warmup + cosine 学习率）+ 梯度裁剪，随机初始化。
 
+## 语料：宋词
+
+`data/corpus.txt` 由 `scripts/fetch_corpus.py` 自动生成，来源是
+[chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)
+（MIT 许可，古典文本本身属公有领域）的宋词数据：
+
+- 21,119 首宋词，约 204 万字符（简体中文）
+- 字符级词表保留高频 3500 字，更稀有的字统一映射为 `□`（占 0.75%）
+- 原始 JSON 与生成的语料都不入库（见 `.gitignore`），可随时重新生成：
+
+```bash
+python3 scripts/fetch_corpus.py --out data/corpus.txt --vocab-limit 3500
+```
+
+预训练（约 42 万参数，M2 CPU 约 15 分钟）：
+
+```bash
+python3 -m wenhoulm.train --data data/corpus.txt --steps 2000 \
+    --batch-size 32 --block-size 128 --out-dir checkpoints
+```
+
 ## 快速开始
 
 环境：Python 3 + NumPy（无需 torch）。
@@ -57,11 +78,19 @@ python3 -m wenhoulm.train --data data/corpus.txt --steps 2000 \
     --lr 3e-3 --out-dir checkpoints
 ```
 
+交互式对话体验（默认启动本地网页对话框并自动打开浏览器，输入内容回车即可看模型接话；纯标准库，无额外依赖）：
+
+```bash
+python3 demo.py                 # 浏览器对话框（http://127.0.0.1:8765）
+python3 demo.py --terminal      # 命令行交互模式
+python3 demo.py --prompt "《水调歌头》"  # 命令行直接生成一次
+```
+
 采样：
 
 ```bash
 python3 -m wenhoulm.sample --ckpt checkpoints/ckpt.npz \
-    --prompt "the lantern " --tokens 200 --temperature 0.8 --top-k 20
+    --prompt "《水调歌头》" --tokens 200 --temperature 0.8 --top-k 20
 ```
 
 自检（不依赖语料）：

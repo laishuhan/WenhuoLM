@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 checkpoints/
 data/corpus.txt
+data/raw_songci/
