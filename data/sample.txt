@@ -1,0 +1,121 @@
+Wenhuo LM sample corpus. Small sentences written for smoke tests. Do not expect poetry here.
+a small robot counts warm bread, because the kettle sings.
+a quiet river waits beside the letters on the desk, as the kettle sings.
+my notebook carries a handful of stars, until the pages keep turning.
+a quiet river remembers a handful of stars, as the pages keep turning.
+the lantern waits beside the sleeping village, because the kettle sings.
+the garden carries the sleeping village, and the lamps begin to glow.
+the north wind hides behind the long road, as the leaves turn over.
+the north wind counts a handful of stars, as the tide comes in.
+a small robot waits beside a handful of stars, as the kettle sings.
+my notebook returns to warm bread, but the fire burns low.
+the train watches its own shadow, while the lamps begin to glow.
+my notebook waits beside its own shadow, as the fire burns low.
+a small robot returns to its own shadow, as the leaves turn over.
+a quiet river hides behind the long road, but the lamps begin to glow.
+the train hides behind the silver morning, because the leaves turn over.
+a small robot watches the letters on the desk, as the fire burns low.
+the train waits beside a handful of stars, but the fire burns low.
+a quiet river carries its own shadow, because the fire burns low.
+the north wind hides behind the letters on the desk, and the fire burns low.
+a small robot counts a handful of stars, until the kettle sings.
+my notebook follows the long road, because the tide comes in.
+the garden hides behind the edge of the map, and the lamps begin to glow.
+the train hides behind its own shadow, while the pages keep turning.
+the north wind hides behind the letters on the desk, because the pages keep turning.
+my notebook counts a handful of stars, while the lamps begin to glow.
+my notebook remembers the silver morning, until the lamps begin to glow.
+the north wind follows the silver morning, while the pages keep turning.
+a small robot watches the long road, because the kettle sings.
+the train hides behind warm bread, until the pages keep turning.
+a quiet river returns to warm bread, and the tide comes in.
+a quiet river remembers the edge of the map, while the leaves turn over.
+a small robot carries a handful of stars, and the lamps begin to glow.
+a quiet river watches the silver morning, and the tide comes in.
+the garden counts its own shadow, but the snow settles down.
+the train waits beside a handful of stars, until the fire burns low.
+the train returns to its own shadow, and the lamps begin to glow.
+a quiet river watches its own shadow, until the lamps begin to glow.
+the lantern remembers the letters on the desk, while the kettle sings.
+the north wind waits beside its own shadow, as the snow settles down.
+the old clock watches the sleeping village, as the snow settles down.
+my notebook remembers the sleeping village, until the tide comes in.
+my notebook returns to the letters on the desk, because the kettle sings.
+the lantern follows the edge of the map, but the tide comes in.
+a small robot returns to the letters on the desk, but the leaves turn over.
+my notebook waits beside the sleeping village, until the tide comes in.
+a small robot remembers the edge of the map, as the kettle sings.
+the train watches a handful of stars, because the leaves turn over.
+the garden remembers the edge of the map, while the pages keep turning.
+a small robot waits beside warm bread, until the pages keep turning.
+a quiet river counts the long road, while the kettle sings.
+the old clock returns to the long road, as the fire burns low.
+a small robot counts the long road, and the kettle sings.
+a quiet river counts warm bread, while the tide comes in.
+the lantern follows the sleeping village, but the tide comes in.
+a small robot follows warm bread, while the kettle sings.
+a small robot returns to warm bread, as the lamps begin to glow.
+the old clock carries the edge of the map, while the kettle sings.
+the old clock counts the long road, until the leaves turn over.
+the lantern watches the edge of the map, and the kettle sings.
+my notebook remembers its own shadow, and the leaves turn over.
+the train carries a handful of stars, until the snow settles down.
+my notebook follows the edge of the map, as the fire burns low.
+my notebook follows the sleeping village, until the lamps begin to glow.
+the garden waits beside warm bread, until the snow settles down.
+a quiet river remembers warm bread, and the tide comes in.
+the north wind waits beside the long road, because the snow settles down.
+the old clock follows the long road, until the tide comes in.
+a quiet river hides behind the edge of the map, while the tide comes in.
+the old clock hides behind warm bread, but the pages keep turning.
+my notebook watches the letters on the desk, and the snow settles down.
+the lantern watches the edge of the map, until the kettle sings.
+the garden watches its own shadow, as the leaves turn over.
+a quiet river remembers a handful of stars, and the bells ring twice.
+the north wind carries the long road, but the lamps begin to glow.
+the garden follows warm bread, while the fire burns low.
+a small robot waits beside its own shadow, and the lamps begin to glow.
+the garden waits beside its own shadow, and the leaves turn over.
+the north wind waits beside the sleeping village, and the bells ring twice.
+a quiet river returns to the silver morning, but the pages keep turning.
+the north wind counts the silver morning, as the tide comes in.
+a quiet river counts its own shadow, and the lamps begin to glow.
+my notebook follows its own shadow, as the tide comes in.
+the north wind returns to the long road, but the snow settles down.
+the lantern follows the silver morning, and the kettle sings.
+my notebook returns to the sleeping village, until the leaves turn over.
+the garden returns to warm bread, as the bells ring twice.
+my notebook remembers the letters on the desk, while the lamps begin to glow.
+the garden watches the silver morning, while the kettle sings.
+a quiet river follows warm bread, while the kettle sings.
+a quiet river hides behind its own shadow, as the tide comes in.
+the north wind carries the edge of the map, while the lamps begin to glow.
+the north wind returns to the silver morning, but the snow settles down.
+a small robot watches the sleeping village, and the bells ring twice.
+my notebook watches the long road, and the snow settles down.
+the garden waits beside the edge of the map, but the tide comes in.
+my notebook carries a handful of stars, but the leaves turn over.
+the old clock hides behind the silver morning, until the kettle sings.
+the north wind follows the sleeping village, and the lamps begin to glow.
+the garden watches the edge of the map, while the bells ring twice.
+the old clock carries warm bread, because the lamps begin to glow.
+the lantern remembers a handful of stars, and the kettle sings.
+the old clock watches a handful of stars, until the fire burns low.
+the lantern carries the sleeping village, until the bells ring twice.
+the lantern returns to a handful of stars, because the leaves turn over.
+a quiet river returns to its own shadow, and the bells ring twice.
+my notebook remembers the sleeping village, because the fire burns low.
+the train hides behind a handful of stars, until the bells ring twice.
+the lantern remembers a handful of stars, as the lamps begin to glow.
+a small robot follows its own shadow, as the lamps begin to glow.
+the lantern returns to the silver morning, until the bells ring twice.
+a quiet river remembers the edge of the map, but the bells ring twice.
+the train returns to the edge of the map, and the tide comes in.
+the north wind waits beside the edge of the map, and the bells ring twice.
+the train waits beside the edge of the map, but the pages keep turning.
+my notebook remembers a handful of stars, as the leaves turn over.
+the old clock follows the letters on the desk, while the bells ring twice.
+a quiet river watches the sleeping village, until the fire burns low.
+the garden carries the long road, and the fire burns low.
+the train hides behind its own shadow, because the lamps begin to glow.
+the garden watches warm bread, but the leaves turn over.
